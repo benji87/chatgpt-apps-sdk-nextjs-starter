@@ -1,0 +1,69 @@
+/* Color System CSS Custom Properties for Tailwind v4 */
+
+:root {
+  /* Light Mode Colors */
+  --color-background-primary: #FFFFFF;
+  --color-background-secondary: #E8E8E8;
+  --color-background-tertiary: #F3F3F3;
+  
+  --color-text-primary: #0D0D0D;
+  --color-text-secondary: #5D5D5D;
+  --color-text-tertiary: #8F8F8F;
+  --color-text-inverted: #8F8F8F;
+  
+  --color-icon-primary: #0D0D0D;
+  --color-icon-secondary: #5D5D5D;
+  --color-icon-tertiary: #8F8F8F;
+  --color-icon-inverted: #8F8F8F;
+  
+  /* Accent Colors */
+  --color-accent-blue: #0285FF;
+  --color-accent-red: #E02E2A;
+  --color-accent-orange: #E25507;
+  --color-accent-green: #008635;
+}
+
+.dark {
+  /* Dark Mode Colors */
+  --color-background-primary: #212121;
+  --color-background-secondary: #303030;
+  --color-background-tertiary: #414141;
+  
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #CDCDCD;
+  --color-text-tertiary: #AFAFAF;
+  --color-text-inverted: #AFAFAF;
+  
+  --color-icon-primary: #FFFFFF;
+  --color-icon-secondary: #CDCDCD;
+  --color-icon-tertiary: #AFAFAF;
+  --color-icon-inverted: #AFAFAF;
+  
+  /* Accent Colors for Dark Mode */
+  --color-accent-red: #FF8583;
+  --color-accent-orange: #FF9E6C;
+  --color-accent-green: #40C977;
+  /* Blue stays the same: #0285FF */
+}
+
+/* Tailwind v4 Color Classes */
+@theme {
+  --color-background-primary: var(--color-background-primary);
+  --color-background-secondary: var(--color-background-secondary);
+  --color-background-tertiary: var(--color-background-tertiary);
+  
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-tertiary: var(--color-text-tertiary);
+  --color-text-inverted: var(--color-text-inverted);
+  
+  --color-icon-primary: var(--color-icon-primary);
+  --color-icon-secondary: var(--color-icon-secondary);
+  --color-icon-tertiary: var(--color-icon-tertiary);
+  --color-icon-inverted: var(--color-icon-inverted);
+  
+  --color-accent-blue: var(--color-accent-blue);
+  --color-accent-red: var(--color-accent-red);
+  --color-accent-orange: var(--color-accent-orange);
+  --color-accent-green: var(--color-accent-green);
+}
