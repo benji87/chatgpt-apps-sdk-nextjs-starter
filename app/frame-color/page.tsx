@@ -56,9 +56,12 @@ const placeholderMenuItems: MenuItem[] = [
 ];
 
 export default function FrameColor() {
-  const handleFrameColorSelection = (color: string) => {
+  const handleFrameColorSelection = async (colorId: string, colorName: string) => {
     // Handle frame color selection
-    console.log('Selected frame color:', color);
+    // This could trigger a tool call or update widget state
+    console.log('Selected frame color:', colorId, colorName);
+    // In a real implementation, this could call a tool to update the selection
+    // For now, ChatGPT will handle the selection via tool calls
   };
 
   const toolOutput = useWidgetProps<{
@@ -77,7 +80,7 @@ export default function FrameColor() {
         {menuItems.map((item) => (
           <div
             key={item.id}
-            onClick={() => handleFrameColorSelection(item.id)}
+            onClick={() => handleFrameColorSelection(item.id, item.name)}
             className="flex items-center gap-4 border-b border-subtle p-4 first:pt-0 last:border-b-0 cursor-pointer hover:bg-surface-subtle transition-colors"
           >
             <div className="w-10 h-10 flex items-center justify-center flex-shrink-0 overflow-hidden">
